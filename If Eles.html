@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marksheet</title>
+</head>
+<body>
+    <h1>Student Marksheet</h1>
+
+    <script>
+        let studentName = prompt("Enter your Name")
+
+        let eng = parseInt(prompt("Enter your Eng marks"))
+        let urdu = parseInt(prompt("Enter your Urdu marks"))
+        let sci = parseInt(prompt("Enter your Sci marks"))
+        let phy = parseInt(prompt("Enter your Phy marks"))
+        let maths = parseInt(prompt("Enter your Maths marks"))
+
+        let total = eng + urdu + sci + phy + maths;
+        
+        let per = total/500*100;
+
+        let marks = per;
+    if (marks >= 90 && marks < 100){
+        document.write(studentName + "You have a A1 Grade" + per + "%")
+    }
+    else if(marks >= 80 && marks <= 89){
+        document.write("You have a A+ Grade")
+    }
+    else if(marks >= 70 && marks < 79){
+        document.write("You have a A Grade")
+    }
+    else if(marks >= 60 && marks < 69){
+        document.write("You have a B Grade")
+    }
+    else if(marks >= 50 && marks < 59){
+        document.write("You have a C Grade")
+    }
+    else if(marks >= 40 && marks < 49){
+        document.write("You have a D Grade")
+    }
+    else{
+        document.write("You are Fail")
+    }
+    </script>
+</body>
+</html>

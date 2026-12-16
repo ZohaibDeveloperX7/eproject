@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event</title>
+    <style>
+        button{
+            padding: 10px;
+            text-align: center;
+            border: 2px;
+            color: yellow;
+            background-color: black;
+            font-weight: bolder;
+        }
+    </style>
+</head>
+<body>
+    <h1>Events and Function</h1>
+    <button onmouseover="ev(fName, lName)">Show more</button><br><br>
+
+    <script>
+        let fName = prompt("ENTER FIRST NAME")
+        let lName = prompt("ENTER LAST NAME")
+
+        function ev (fName, lName){
+        document.write(fName + " " + lName + " " + "This is Event" +"<br>")
+        }
+        for (a = 0; a <= 100; a++) {
+            document.write(a +"<br>")
+        }
+        var stdName = "Zohaib";
+        var age = 18;
+        document.write(a)
+    </script>
+</body>
+</html>

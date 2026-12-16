@@ -1,0 +1,47 @@
+.banner{
+    text-align: center;
+    background: rgb(194, 194, 194);
+    border-style: solid;
+    border-left-style: none;
+    border-right-style: none;
+    border-top-width: thick;
+    border-bottom-width: thick;
+    font-family: fantasy;
+    font-size: 30px;
+}
+.pp{
+    background-color: rgb(192, 243, 97);
+    text-align: justify;
+    border-style: solid;
+    border-width: thick thin thick thin;
+}
+.imp{
+    background-color: bisque;
+    border-top: dashed thin grey;
+    border-bottom: ridge thick rgb(53, 53, 53);
+    border-right: dotted thin red;
+    border-left: inset medium peru;
+}
+ul{
+    list-style: square;
+}
+.flower{
+    border: solid thin brown;
+    width: 300px;
+    border-width: 20px;
+    border-radius: 25px;
+    box-shadow: 4px 4px 15px black;
+    margin: auto;
+}
+.flo{
+    text-align: center;
+    font-size: 45px;
+    border: 2px solid red;
+    line-height: 70px;
+    border-top-style: ridge thick;
+    border-bottom-style: dashed;
+    background-color: aqua;
+}
+.lorem{
+    text-align: center;
+}

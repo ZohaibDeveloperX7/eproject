@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS</title>
+    <style>
+        body{
+            margin: 20px;
+        }
+        h1{
+            text-align: center;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 45px;
+            border: 2px;
+            border-color: black;
+            background-color: rgb(49, 49, 49);
+            color: white;
+            border-radius: 20px;
+            width: 500px;
+            border-right: auto;
+            border-left: auto;
+            margin: auto;
+        }
+        h1:hover{
+            background-color: rgb(161, 20, 20);
+        }
+        h2{
+            background: rgb(0, 121, 121);
+            color: white;
+            padding: 10px;
+        }
+        .container{
+            border: 2px solid black;
+            height: 200px;
+            margin-bottom: 50px;
+            position: relative;
+            background: rgb(116, 75, 75);
+        }
+        .box{
+            width: 100px;
+            height: 100px;
+            color: rgb(255, 255, 255);
+            text-align: center;
+            line-height: 100px;
+            font-weight: bold;
+            position: relative;
+        }
+        .static{
+            background-color: rgb(46, 46, 180);
+            position: static;
+            top: 20px;
+            bottom: 20%;
+        }
+        .relative{
+            background-color: rgb(46, 46, 180);
+            position: relative;
+            top: 50px;
+            left: 50px;
+            bottom: 100px;
+        }
+        .absolute{
+            background-color: rgb(46, 46, 180);
+            position: absolute;
+            top: 30px;
+            left: 200px;
+        }
+        .fixed{
+            background-color: rgb(46, 46, 180);
+            position: fixed;
+            left: 50px;
+        }
+        .sticky{
+            background-color: rgb(46, 46, 180);
+            position: sticky;
+            z-index: 100;
+        }
+    </style>
+</head>
+<body>
+    <H1>CSS POSITIONS</H1>
+    <h2>1. Static Position</h2>
+    <div class="container">
+       <div class="box static">Static</div>
+    </div>
+    <h2>2. Relative</h2>
+    <div class="container">
+      <div class="box relative">Relative</div>
+    </div>
+    <h2>3. Absolute</h2>
+    <div class="container">
+      <div class="box absolute">Absolute</div>
+    </div>
+    <h2>4. Fixed</h2>
+    <div class="container">
+      <div class="box fixed">Fixed</div>
+    </div>
+    <h2>5. Sticky</h2>
+    <div class="container">
+      <div class="box sticky">Sticky</div>
+    </div>
+</body>
+</html>

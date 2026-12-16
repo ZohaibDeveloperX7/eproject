@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLEX</title>
+    <link rel="icon" href="css.png">
+    <style>
+        .flex-container{
+            background-color: blue;
+            display: flex;
+            justify-content: center;
+            /* flex-direction: column-reverse; */
+            flex-flow: row wrap;
+            align-items: stretch;
+            /* align-content: space-around; */
+        }
+        .flex-container > div{
+            background-color: aquamarine;
+            width: 100px;
+            margin: 10px;
+            text-align: center;
+            line-height: 75px;
+            font-size: 30px;
+            box-shadow: 2px 2px 20px rgb(0, 0, 0);
+        }
+        .grid-container{
+            display: grid;
+            height: 300px;
+            /* justify-content: space-between; */
+            grid-template-columns: auto auto auto auto auto auto;
+            grid-gap: 30px;
+            background-color: brown;
+            padding: 10px;
+        }
+        .grid-container > div{
+            background-color: aqua;
+            border: 2px solid black;
+            text-align: center;
+            padding: 20px;
+            font-size: 30px;
+        }
+        .item1:hover{
+            transform: scale();
+        }
+        /* .item5{
+            grid-column: 3 /span5;
+        } */
+    </style>
+</head>
+<body>
+    <div class="flex-container">
+        <div>A</div>
+        <div>B</div>
+        <div style="align-self: flex-end">C</div>
+        <div style="flex: 200px">D</div>
+        <div>E</div>
+        <div>F</div>
+        <div>G</div>
+        <div>H</div>
+        <div>I</div>
+        <!-- <div>J</div>
+        <div>K</div> -->
+        <!-- <div>L</div>
+        <div>M</div>
+        <div>N</div> 
+        <div>O</div>
+        <div>P</div>
+        <div>Q</div>
+        <div>R</div>  -->
+    </div><br><br><br><br><br>
+    <div class="grid-container">
+        <div class="item1">1</div>
+        <div class="item2">2</div>
+        <div class="item3">3</div>
+        <div class="item4">4</div>
+        <div class="item5">5</div>
+        <div class="item6">6</div>
+        <div class="item7">7</div>
+        <div class="item8">8</div>
+        <div class="item9">9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+    </div>
+</body>
+</html>
